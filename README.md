@@ -10,15 +10,14 @@
 - [xwin](https://github.com/KrzysztofMarciniak/xwin) + [xxt](https://github.com/KrzysztofMarciniak/xxt) (with [Fixed](https://en.wikipedia.org/wiki/Fixed_(typeface)))  
 - [s-nail](https://repo.or.cz/s-mailx.git)
 - [mcabber](https://mcabber.com/)
+- [web](https://github.com/KrzysztofMarciniak/web)
 - [rss89](https://github.com/KrzysztofMarciniak/rss89)
+- [see89](https://github.com/KrzysztofMarciniak/see89)
+- [fetch89](https://github.com/KrzysztofMarciniak/fetch89)
 - [jvi](https://github.com/KrzysztofMarciniak/jvi)
 - [cpass2](https://github.com/KrzysztofMarciniak/cpass2)
 - [screenc](https://github.com/KrzysztofMarciniak/screenc)
-- [jbi](https://github.com/KrzysztofMarciniak/jbi)
 - [wk](https://github.com/KrzysztofMarciniak/wk)
-- [web](https://github.com/KrzysztofMarciniak/web)
-- [see89](https://github.com/KrzysztofMarciniak/see89)
-- [fetch89](https://github.com/KrzysztofMarciniak/fetch89)
     
 ## Featured projects
 
