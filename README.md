@@ -83,9 +83,7 @@
 
 | Article | Link |
 |---|---|
-| *What Linux Means to Me* | [Read the PDF](https://github.com/KrzysztofMarciniak/What-Linux-Means-to-Me/blob/master/main.pdf) |
 | *Design and Implementation of mwm and mwm+: Minimal X11 Tiling Window Managers in C* | [DOI: 10.5281/zenodo.15824542](https://doi.org/10.5281/zenodo.15824542) |
-| *Dual-Model Simple Cache (DMSC) and Triple-Model Adaptive Routing (TMAR): Multi-Model Optimization* | [DOI: 10.5281/zenodo.14957147](https://doi.org/10.5281/zenodo.14957147) |
 
 ## Certifications
 
@@ -99,10 +97,4 @@
 | Exercism | [Krzysztof Marciniak](https://exercism.org/profiles/KrzysztofMarciniak/solutions?order=newest_first) |
 | LeetCode | [krzysztofmarciniak](https://leetcode.com/u/krzysztofmarciniak/) |
 | TryHackMe | [KrzysztofMar](https://tryhackme.com/p/KrzysztofMar) |
-| GitLab | [krzysztofmarciniak](https://gitlab.com/krzysztofmarciniak) |
 | LinkedIn | [Krzysztof Marciniak](https://www.linkedin.com/in/krzysztofmarciniakit/) |
-| Crowdin | [krzysztofmarciniak](https://crowdin.com/profile/krzysztofmarciniak) |
-
-## Gist
-
-- [AI prompt for generating Anki math flashcards with LaTeX formatting](https://gist.github.com/KrzysztofMarciniak/c11bdede6f659bbcc890de7595318409)
