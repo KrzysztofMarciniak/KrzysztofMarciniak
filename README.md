@@ -14,7 +14,7 @@
 - [rss89](https://github.com/KrzysztofMarciniak/rss89)
 - [see89](https://github.com/KrzysztofMarciniak/see89)
 - [fetch89](https://github.com/KrzysztofMarciniak/fetch89)
-- [jvi](https://github.com/KrzysztofMarciniak/jvi)
+- [emc](https://github.com/krzysztofMarciniak/emc)
 - [cpass2](https://github.com/KrzysztofMarciniak/cpass2)
 - [screenc](https://github.com/KrzysztofMarciniak/screenc)
 - [wk](https://github.com/KrzysztofMarciniak/wk)
