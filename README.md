@@ -2,11 +2,9 @@
 
 ![Profile views](https://visitor-badge.laobi.icu/badge?page_id=KrzysztofMarciniak.KrzysztofMarciniak&left_color=black)
 
-## Software I Use Daily
-
 ![desktop](desktop.png)
 [wallpaper](https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition)
-
+## Software I Use Daily
 - [xwin](https://github.com/KrzysztofMarciniak/xwin) - tiling window manager tools
 - [xxt](https://github.com/KrzysztofMarciniak/xxt) - terminal emulator (with [Fixed](https://en.wikipedia.org/wiki/Fixed_(typeface)) font)
 - [emc](https://github.com/krzysztofMarciniak/emc) - emacs-like editor
