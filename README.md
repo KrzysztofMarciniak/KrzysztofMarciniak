@@ -7,17 +7,18 @@
 ![desktop](desktop.png)
 [wallpaper](https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition)
 
-- [xwin](https://github.com/KrzysztofMarciniak/xwin) + [xxt](https://github.com/KrzysztofMarciniak/xxt) (with [Fixed](https://en.wikipedia.org/wiki/Fixed_(typeface)))  
-- [s-nail](https://repo.or.cz/s-mailx.git)
-- [mcabber](https://mcabber.com/)
-- [web](https://github.com/KrzysztofMarciniak/web)
-- [rss89](https://github.com/KrzysztofMarciniak/rss89)
-- [see89](https://github.com/KrzysztofMarciniak/see89)
-- [fetch89](https://github.com/KrzysztofMarciniak/fetch89)
-- [emc](https://github.com/krzysztofMarciniak/emc)
-- [cpass2](https://github.com/KrzysztofMarciniak/cpass2)
-- [screenc](https://github.com/KrzysztofMarciniak/screenc)
-- [wk](https://github.com/KrzysztofMarciniak/wk)
+- [xwin](https://github.com/KrzysztofMarciniak/xwin) - tiling window manager tools
+- [xxt](https://github.com/KrzysztofMarciniak/xxt) - terminal emulator (with [Fixed](https://en.wikipedia.org/wiki/Fixed_(typeface)) font)
+- [emc](https://github.com/krzysztofMarciniak/emc) - emacs-like editor
+- [rss89](https://github.com/KrzysztofMarciniak/rss89) - rss client
+- [see89](https://github.com/KrzysztofMarciniak/see89) - searching the web from terminal
+- [fetch89](https://github.com/KrzysztofMarciniak/fetch89) - fetch a URL over HTTP or HTTPS and print the body.
+- [s-nail](https://repo.or.cz/s-mailx.git) - mail client
+- [mcabber](https://mcabber.com/) - xmpp client
+- [web](https://github.com/KrzysztofMarciniak/web) - terminal HTML reader
+- [cpass2](https://github.com/KrzysztofMarciniak/cpass2) - password manager
+- [screenc](https://github.com/KrzysztofMarciniak/screenc) - screenshot tool
+- [wk](https://github.com/KrzysztofMarciniak/wk) - file-based kanban
     
 ## Featured projects
 
