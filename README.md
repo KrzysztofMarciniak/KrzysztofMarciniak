@@ -17,7 +17,7 @@
 - [cpass2](https://github.com/KrzysztofMarciniak/cpass2) - password manager
 - [screenc](https://github.com/KrzysztofMarciniak/screenc) - screenshot tool
 - [wk](https://github.com/KrzysztofMarciniak/wk) - file-based kanban
-- [daemon](https://github.com/KrzysztofMarciniak/daemon) - KISS chroot application runner
+- [daemon](https://github.com/KrzysztofMarciniak/daemon) - chroot application runner
     
 ## Featured projects
 
