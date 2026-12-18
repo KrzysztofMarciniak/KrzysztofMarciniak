@@ -6,7 +6,7 @@
 [wallpaper](https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition)
 ## Software I Use Daily
 - [xwin](https://github.com/KrzysztofMarciniak/xwin) - tiling window manager tools
-- [xxt](https://github.com/KrzysztofMarciniak/xxt) - terminal emulator (with [Fixed](https://en.wikipedia.org/wiki/Fixed_(typeface)) font)
+- [xxt](https://github.com/KrzysztofMarciniak/xxt) - terminal emulator (with [Fixed - 10x20](https://en.wikipedia.org/wiki/Fixed_(typeface)) font)
 - [emc](https://github.com/KrzysztofMarciniak/emc) - emacs-like editor
 - [rss89](https://github.com/KrzysztofMarciniak/rss89) - rss client
 - [see89](https://github.com/KrzysztofMarciniak/see89) - searching the web from terminal
