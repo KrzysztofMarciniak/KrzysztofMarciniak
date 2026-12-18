@@ -11,13 +11,13 @@
 - [rss89](https://github.com/KrzysztofMarciniak/rss89) - rss client
 - [see89](https://github.com/KrzysztofMarciniak/see89) - searching the web from terminal
 - [fetch89](https://github.com/KrzysztofMarciniak/fetch89) - fetch a URL over HTTP or HTTPS and print the body
-- [s-nail](https://repo.or.cz/s-mailx.git) - email client
+- [mailread](https://github.com/KrzysztofMarciniak/mailread) - email reader
 - [mcabber](https://mcabber.com/) - xmpp client
 - [web](https://github.com/KrzysztofMarciniak/web) - terminal HTML reader
 - [cpass2](https://github.com/KrzysztofMarciniak/cpass2) - password manager
 - [screenc](https://github.com/KrzysztofMarciniak/screenc) - screenshot tool
 - [wk](https://github.com/KrzysztofMarciniak/wk) - file-based kanban
-- [daemon](https://github.com/KrzysztofMarciniak/daemon) - chroot application runner
+- [chroot-runner](https://github.com/KrzysztofMarciniak/chroot-runner) - chroot application runner
     
 ## Featured projects
 
