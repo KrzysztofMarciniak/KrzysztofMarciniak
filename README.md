@@ -17,7 +17,7 @@
 - [cpass2](https://github.com/KrzysztofMarciniak/cpass2) - password manager
 - [screenc](https://github.com/KrzysztofMarciniak/screenc) - screenshot tool
 - [wk](https://github.com/KrzysztofMarciniak/wk) - file-based kanban
-- [chroot-runner](https://github.com/KrzysztofMarciniak/chroot-runner) - chroot application runner ([guix-custom-icecat](https://github.com/KrzysztofMarciniak/chroot-runner/blob/master/apps/guix-custom-icecat.cr))
+- [chroot-runner](https://github.com/KrzysztofMarciniak/chroot-runner) - Each app lives in its own rootfs and is described by a short shell script.  ([guix-custom-icecat](https://github.com/KrzysztofMarciniak/chroot-runner/blob/master/apps/guix-custom-icecat.cr))
     
 ## Featured projects
 
