@@ -7,6 +7,7 @@
 ## Software I Use Daily
 - [xwin](https://github.com/KrzysztofMarciniak/xwin) - tiling window manager tools
 - [xxt](https://github.com/KrzysztofMarciniak/xxt) - terminal emulator (with [Fixed - 10x20](https://en.wikipedia.org/wiki/Fixed_(typeface)) font)
+- [13kb-launcher](https://github.com/KrzysztofMarciniak/13kb-launcher) - android launcher
 - [emc](https://github.com/KrzysztofMarciniak/emc) - emacs-like editor
 - [rss89](https://github.com/KrzysztofMarciniak/rss89) - rss client
 - [see89](https://github.com/KrzysztofMarciniak/see89) - searching the web from terminal
