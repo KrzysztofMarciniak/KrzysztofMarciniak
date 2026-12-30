@@ -5,19 +5,22 @@
 ## Software I Use Daily
 
 ![desktop](desktop.png)
-[wallpaper](https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition)
+[wallpaper](https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition): Amundsen's expedition, the first to reach the South Pole.
 
-- [xwin](https://github.com/KrzysztofMarciniak/xwin) + [xxt](https://github.com/KrzysztofMarciniak/xxt) (with [Fixed](https://en.wikipedia.org/wiki/Fixed_(typeface)))  
-- [s-nail](https://repo.or.cz/s-mailx.git)
-- [mcabber](https://mcabber.com/)
-- [web](https://github.com/KrzysztofMarciniak/web)
-- [rss89](https://github.com/KrzysztofMarciniak/rss89)
-- [see89](https://github.com/KrzysztofMarciniak/see89)
-- [fetch89](https://github.com/KrzysztofMarciniak/fetch89)
-- [jvi](https://github.com/KrzysztofMarciniak/jvi)
-- [cpass2](https://github.com/KrzysztofMarciniak/cpass2)
-- [screenc](https://github.com/KrzysztofMarciniak/screenc)
-- [wk](https://github.com/KrzysztofMarciniak/wk)
+- [xwin](https://github.com/KrzysztofMarciniak/xwin): modular tiling window manager in C89.
+- [xxt](https://github.com/KrzysztofMarciniak/xxt): tiny X11 terminal where every feature is a patch.
+- [Fixed](https://en.wikipedia.org/wiki/Fixed_(typeface)): classic X11 bitmap font.
+- [mailread](https://github.com/KrzysztofMarciniak/mailread): plain terminal mbox reader, no dependencies.
+- [13kb-launcher](https://github.com/KrzysztofMarciniak/13kb-launcher): minimal black and white Android home screen.
+- [chroot-runner](https://github.com/KrzysztofMarciniak/chroot-runner): runs apps in isolated chroot environments.
+- [web](https://github.com/KrzysztofMarciniak/web): small terminal HTML reader and pager.
+- [rss89](https://github.com/KrzysztofMarciniak/rss89): minimal RSS/Atom reader using plain files.
+- [see89](https://github.com/KrzysztofMarciniak/see89): searches wiby.me and DuckDuckGo from the terminal.
+- [fetch89](https://github.com/KrzysztofMarciniak/fetch89): fetches URLs over HTTP or HTTPS.
+- [emc](https://github.com/KrzysztofMarciniak/emc): Emacs-like editor, scriptable in C.
+- [ed](https://en.wikipedia.org/wiki/Ed_(text_editor)): the original Unix line editor.
+- [cpass2](https://github.com/KrzysztofMarciniak/cpass2): minimal encrypted password manager.
+- [screenc](https://github.com/KrzysztofMarciniak/screenc): simple PNG screenshot tool for X11.
     
 ## Featured projects
 
